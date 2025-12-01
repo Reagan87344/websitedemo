@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: #333333ff;
+}
+
+:root {
+    --primary: blueviolet;
+}
+
+/* Hero Section */
+.hero {
+    background: var(--primary);
+    color: white;
+    padding: 130px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.highlight {
+    color: #ffdd57;
+}
+
+.cta-btn {
+    padding: 10px 20px;
+    background: #fff;
+    color: var(--primary);
+    border-radius: 5px;
+    margin-top: 20px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Section Titles */
+section h2 {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+/* About Section */
+.about {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* Skills */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.skill-card {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.project-card {
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.project-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Contact Form */
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+.contact button {
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
